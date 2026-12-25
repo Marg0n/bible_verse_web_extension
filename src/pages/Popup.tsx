@@ -338,7 +338,7 @@ export default function Popup() {
               }}
             />
           </div>
-          <p className="text-[10px] font-bold text-zinc-900 uppercase tracking-widest opacity-80 whitespace-nowrap">
+          <p className="text-[10px] font-bold text-zinc-50 uppercase tracking-widest opacity-80 whitespace-nowrap">
             {today}
           </p>
         </div>
